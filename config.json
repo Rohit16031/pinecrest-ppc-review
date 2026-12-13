@@ -1,0 +1,22 @@
+{
+  "thresholds": {
+    "min_roas_to_add": 3.0,
+    "min_conversions_to_add": 1,
+    "wasted_spend_min_cost": 15.0,
+    "wasted_spend_min_clicks": 10
+  },
+  "negative_intent_words": {
+    "free": "Looking for something free, not buying",
+    "repair": "Wants to fix an item, not buy one",
+    "fix": "Wants to fix an item, not buy one",
+    "rental": "Wants to rent, not buy",
+    "rent": "Wants to rent, not buy",
+    "how to": "Looking for instructions, not shopping",
+    "diy": "Looking to make it themselves, not buy",
+    "used": "Looking for second-hand items",
+    "jobs": "Job seeker, not a customer",
+    "near me": "Looking for a place or local service"
+  },
+  "competitor_brands": ["coleman", "msr", "jetboil", "rei", "big agnes", "nemo", "kelty", "marmot"],
+  "products_not_sold": ["kids", "child", "toddler", "hammock", "kayak"]
+}
